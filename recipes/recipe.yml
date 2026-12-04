@@ -9,6 +9,11 @@ description: Aurora Stable with Broadcom BCM4360 Wi-Fi drivers for MacBookAir7,2
 base-image: ghcr.io/ublue-os/aurora-dx
 image-version: stable # You can pin to a specific version of Fedora as well
 
+alt-tags:
+  - latest
+  - stable
+  - stable-macbookair7-2
+
 # module configuration, executed in order
 # you can include multiple instances of the same module
 modules:
