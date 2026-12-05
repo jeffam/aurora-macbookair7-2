@@ -58,6 +58,8 @@ modules:
           - org.videolan.VLC
           - org.gnome.Loupe
           - com.spotify.Client
+          - org.jellyfin.JellyfinDesktop
+          - com.github.iwalton3.jellyfin-mpv-shim
       - scope: user # Also add Flathub user repo, but no user packages
 
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
